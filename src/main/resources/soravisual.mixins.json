@@ -1,0 +1,13 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "dev.sora.visual.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientWorldMixin",
+    "FogRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

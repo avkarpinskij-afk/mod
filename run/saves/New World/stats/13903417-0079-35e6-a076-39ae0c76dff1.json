@@ -1,0 +1,38 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 5536,
+      "minecraft:time_since_rest": 1809,
+      "minecraft:walk_one_cm": 7582,
+      "minecraft:total_world_time": 1929,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 9485,
+      "minecraft:mob_kills": 5,
+      "minecraft:play_time": 1809,
+      "minecraft:damage_dealt": 775,
+      "minecraft:jump": 34,
+      "minecraft:time_since_death": 1809,
+      "minecraft:drop": 3
+    },
+    "minecraft:picked_up": {
+      "minecraft:string": 4,
+      "minecraft:bow": 1,
+      "minecraft:arrow": 1,
+      "minecraft:bone": 1
+    },
+    "minecraft:used": {
+      "minecraft:bow": 3
+    },
+    "minecraft:dropped": {
+      "minecraft:string": 4,
+      "minecraft:bone": 1
+    },
+    "minecraft:killed": {
+      "minecraft:zombie": 1,
+      "minecraft:slime": 1,
+      "minecraft:skeleton": 1,
+      "minecraft:spider": 2
+    }
+  },
+  "DataVersion": 4671
+}
